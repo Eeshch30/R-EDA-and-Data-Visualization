@@ -62,7 +62,7 @@ The project includes:
 ```text
 r-programming-data-visualization/
 │
-├── R_assignment.R
+├── R Data Visualization.R
 └── README.md
 ```
 
